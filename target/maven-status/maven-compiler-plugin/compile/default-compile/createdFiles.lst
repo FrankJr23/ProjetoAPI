@@ -1,0 +1,4 @@
+com\consumption\crud\controllers\PessoaController.class
+com\consumption\crud\repositories\PessoaRepository.class
+com\consumption\crud\models\PessoaModel.class
+com\consumption\crud\CrudApplication.class
